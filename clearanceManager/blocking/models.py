@@ -1,5 +1,4 @@
 from django.db import models
-from django.conf import setting
 from users.models import userProfile
 from users.models import adminProfile
 # Create your models here.

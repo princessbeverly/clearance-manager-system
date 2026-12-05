@@ -52,7 +52,6 @@ class studentProfile(models.Model):
     college = models.CharField(
         max_length=20,
         choices=College.choices,
-        isnull=False,
     )
 
 
