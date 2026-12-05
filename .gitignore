@@ -1,0 +1,17 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+.env
+.venv/
+venv/
+
+# Node / React (Vite)
+node_modules/
+dist/
+.env.local
+
+# OS / Editor
+.DS_Store
+Thumbs.db
