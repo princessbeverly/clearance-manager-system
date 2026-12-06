@@ -1,16 +1,11 @@
-from django.shortcuts import render
-from django.http import HttpResponse
-from users.models import userProfile
-from users.models import adminProfile
-from blocking.models import clearanceProfile
-# Create your views here.
+from django.http import JsonResponse
+from django.views import View
+from .models import userProfile
+from .models import clearanceProfile
 
-def admin_dashboard(request):
-    # Get all of the clearance profiles from the database
-    clearance_profiles = clearanceProfile.objects.all()
+class generalTabAdminView(View):
+	def get(self, request):  
+        # is it necessary for self to be here?
 
-    # Get all of the student profiles from the database
-    student_profiles = userProfile.objects.filter(user_role='Student')
-
-    
-
+		user_role_filter = request.GET.get("user_role", Student)  # Default to 'Student' if not provided
+       

@@ -1,4 +1,5 @@
 from .models import userProfile, studentProfile
+from .models import adminProfile, superAdminProfile
 
 class studentRegistration():
     def __init__(self, first_name, last_name, email, password, role, college):
