@@ -36,7 +36,6 @@ class superAdminProfile(models.Model):
 
 class studentProfile(models.Model):
     student_id = models.CharField(max_length=9, unique=True)
-    user_id = models.ForeignKey(userProfile, on_delete=models.CASCADE, related_name='student_profile')
     program = models.CharField(max_length=300)
     user_id = models.ForeignKey(userProfile, on_delete=models.CASCADE, related_name='student_profile')
 
